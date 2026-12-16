@@ -1,0 +1,62 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.BeatAPI/pixverse-v7-mcp",
+  "title": "PixVerse V7 API MCP — BeatAPI",
+  "description": "PixVerse V7 API MCP on BeatAPI: 4–60s 2K reference-driven video with synced audio.",
+  "websiteUrl": "https://docs.beatapi.io/api-reference/video-api/pixverse-v7",
+  "icons": [
+    {
+      "src": "https://beatapi.io/logo-light.png",
+      "mimeType": "image/png",
+      "theme": "light"
+    },
+    {
+      "src": "https://beatapi.io/logo-dark.png",
+      "mimeType": "image/png",
+      "theme": "dark"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/BeatAPI/pixverse-v7-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@beatapi/pixverse-v7-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "BEATAPI_API_KEY",
+          "description": "Your BeatAPI Bearer API key from https://beatapi.io/dashboard/apikeys",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "BEATAPI_MODEL",
+          "description": "Optional model ID override (defaults to pixverse-v7)",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://beatapi.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <BEATAPI_API_KEY> from https://beatapi.io/dashboard/apikeys",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

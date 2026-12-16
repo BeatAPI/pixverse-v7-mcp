@@ -1,0 +1,69 @@
+{
+  "name": "@beatapi/pixverse-v7-mcp",
+  "version": "1.0.0",
+  "description": "Official BeatAPI MCP server for PixVerse V7 API (pixverse-v7): 4–60s up to 2K reference-driven video with synced audio from up to 30 images, 5 videos, and 5 audio clips.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "pixverse-v7-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --http",
+    "test": "npm run build && node --test test/server.test.mjs",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "pixverse-v7",
+    "pixverse-v7-api",
+    "pixverse-v7-mcp",
+    "pixverse-api",
+    "pixverse",
+    "ai-video",
+    "ai-video-generation",
+    "ai-video-generator",
+    "reference-to-video",
+    "image-to-video",
+    "video-to-video",
+    "audio-to-video",
+    "video-api",
+    "beatapi",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "model-context-protocol"
+  ],
+  "author": "BeatAPI <support@beatapi.io>",
+  "license": "MIT",
+  "homepage": "https://docs.beatapi.io/api-reference/video-api/pixverse-v7",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BeatAPI/pixverse-v7-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BeatAPI/pixverse-v7-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "io.github.BeatAPI/pixverse-v7-mcp"
+}

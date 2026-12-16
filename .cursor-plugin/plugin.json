@@ -1,0 +1,17 @@
+{
+  "name": "pixverse-v7-mcp",
+  "description": "Official BeatAPI MCP server for PixVerse V7 API (pixverse-v7) in Cursor, Claude, Windsurf, and any MCP client.",
+  "version": "1.0.0",
+  "author": {
+    "name": "BeatAPI",
+    "url": "https://beatapi.io"
+  },
+  "homepage": "https://docs.beatapi.io/api-reference/video-api/pixverse-v7",
+  "repository": "https://github.com/BeatAPI/pixverse-v7-mcp",
+  "license": "MIT",
+  "categories": [
+    "AI",
+    "Video Generation",
+    "MCP"
+  ]
+}

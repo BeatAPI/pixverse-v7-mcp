@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "pixverse-v7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@beatapi/pixverse-v7-mcp"
+      ],
+      "env": {
+        "BEATAPI_API_KEY": "sk-your-beatapi-key"
+      }
+    }
+  }
+}
